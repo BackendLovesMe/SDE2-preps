@@ -36,3 +36,13 @@ Why does a shallower B+ Tree improve performance when a balanced BST and a B+ Tr
 - Never mark a subject mastered solely because it was explained.
 - Include yesterday-to-today comparison and the next day's priorities.
 - Keep proprietary information, credentials and private work data out of this public repository.
+
+## Job description tracker
+
+| ID | Company / role | Tracked details | Status |
+|---|---|---|---|
+| JD-001 | Agrim — SDE-2 | Node.js, SQL, Redis, Kafka, microservices, system design | Earlier discussion; source JD not stored in this repository |
+| JD-002 | Alaan — SDE-2 | Project deep dive, URL shortener, incident, PR review, SQL vs MongoDB | Earlier technical questionnaire discussion |
+| [JD-003](job-descriptions/JD-003-ConveGenius-SDE2.md) | ConveGenius — SDE-2 Node.js Developer | Node.js/Express, SQL, MongoDB/DynamoDB, WebSockets, SOLID, AI backends, DSA, HLD | Extracted from supplied 2-page PDF on 30 Nov 2026 |
+
+**Recurring high-priority themes:** Node.js, SQL/databases, scalable microservices, DSA, HLD and practical backend debugging. New JD-003 focus: WebSockets and AI-enhanced backend features.
