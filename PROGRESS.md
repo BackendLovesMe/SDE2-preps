@@ -1,0 +1,38 @@
+# SDE-2 Preparation Progress
+
+**Target:** Interview readiness by 12 January 2027  
+**Last documented study day:** 29 November 2026  
+**Progress rule:** Explained is not the same as practised or mastered.
+
+## Daily log
+
+| Date | Actually covered | Practical status | Next step |
+|---|---|---|---|
+| [2026-11-29](daily-learning/2026-11-29.md) | JavaScript async/await, forEach/map/Promise.all, sequential loop/recursion/error handling; SQL indexing, InnoDB pages, BST/B-Tree/B+ Tree, range queries and indexing trade-offs | Discussion and explanations; no independent SQL coding solution verified | B+ Tree I/O follow-up; clustered/secondary/composite indexes; SQL queries; begin HLD and LLD |
+
+## Subject tracker
+
+| Track | Confirmed learning in daily log | Not yet confirmed complete |
+|---|---|---|
+| SQL | Full scans, indexes and write overhead; BST, B-Tree, B+ Tree; range scan concept | Clustered vs secondary indexes, composite indexes, EXPLAIN, practical query optimization, window functions |
+| JavaScript | Async callbacks in forEach; map + Promise.all; for...of; error handling; recursion | Confident independent implementation and failure-handling mock |
+| TypeScript | — | Interface/type, generics, utility types and practical coding |
+| Node.js | — | Event loop, libuv, workers, memory profiling revision |
+| HLD | Roadmap planned only | Requirements, scaling, caching, major design exercises |
+| LLD | Roadmap planned only | OOP in TypeScript, SOLID, patterns and design exercises |
+| DSA | — | Missing number, Two Sum and further problems |
+| Job search | Strategy discussed only | Actual applications/referrals not verified |
+
+## Important corrections
+- Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
+- `forEach` can invoke async callbacks but does not await their returned promises.
+- `map` collects the promises; `Promise.all` waits for fulfillment or rejects on a failure, without cancelling already-started operations.
+
+## Pending question from 29 November
+Why does a shallower B+ Tree improve performance when a balanced BST and a B+ Tree are both logarithmic? Review I/O and page access costs; ask learner to explain independently.
+
+## Journal maintenance
+- Record only verifiable work from available conversations.
+- Never mark a subject mastered solely because it was explained.
+- Include yesterday-to-today comparison and the next day's priorities.
+- Keep proprietary information, credentials and private work data out of this public repository.
