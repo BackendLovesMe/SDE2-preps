@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 29 November 2026  
+**Last documented study day:** 30 November 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -10,23 +10,28 @@
 |---|---|---|---|
 | [2026-11-29](daily-learning/2026-11-29.md) | JavaScript async/await, forEach/map/Promise.all, sequential loop/recursion/error handling; SQL indexing, InnoDB pages, BST/B-Tree/B+ Tree, range queries and indexing trade-offs | Discussion and explanations; no independent SQL coding solution verified | B+ Tree I/O follow-up; clustered/secondary/composite indexes; SQL queries; begin HLD and LLD |
 
+| [2026-11-30](daily-learning/2026-11-30.md) | PostgreSQL heap/TID, clustered vs secondary, composite indexes, sorting, selectivity, index methods; JD-003 analysis | Four index scenarios attempted; corrections needed; no mastery or SQL execution verified | Finish index types, latest-order query, EXPLAIN, begin HLD/LLD/DSA |
+
 ## Subject tracker
 
 | Track | Confirmed learning in daily log | Not yet confirmed complete |
 |---|---|---|
-| SQL | Full scans, indexes and write overhead; BST, B-Tree, B+ Tree; range scan concept | Clustered vs secondary indexes, composite indexes, EXPLAIN, practical query optimization, window functions |
+| SQL | Full scans, tree structures, write overhead; heap/TID and clustered/secondary explained; composite indexes, sorting and selectivity attempted; six PostgreSQL methods introduced | Independent index selection, covering/partial/spatial indexes, EXPLAIN, practical queries and window functions |
 | JavaScript | Async callbacks in forEach; map + Promise.all; for...of; error handling; recursion | Confident independent implementation and failure-handling mock |
 | TypeScript | — | Interface/type, generics, utility types and practical coding |
 | Node.js | — | Event loop, libuv, workers, memory profiling revision |
 | HLD | Roadmap planned only | Requirements, scaling, caching, major design exercises |
 | LLD | Roadmap planned only | OOP in TypeScript, SOLID, patterns and design exercises |
 | DSA | — | Missing number, Two Sum and further problems |
-| Job search | Strategy discussed only | Actual applications/referrals not verified |
+| Job search | Three JDs tracked; ConveGenius analyzed 30 Nov | Actual applications/referrals not verified |
 
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
 - `forEach` can invoke async callbacks but does not await their returned promises.
 - `map` collects the promises; `Promise.all` waits for fulfillment or rejects on a failure, without cancelling already-started operations.
+
+- Composite index column order determines usable search prefixes and ordering; a missing middle equality condition can prevent sort elimination.
+- A suitable index is not necessarily cheaper than a sequential scan when most rows match.
 
 ## Pending question from 29 November
 Why does a shallower B+ Tree improve performance when a balanced BST and a B+ Tree are both logarithmic? Review I/O and page access costs; ask learner to explain independently.
