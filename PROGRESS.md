@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 30 November 2026  
+**Last documented study day:** 1 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -12,14 +12,16 @@
 
 | [2026-11-30](daily-learning/2026-11-30.md) | PostgreSQL heap/TID, clustered vs secondary, composite indexes, sorting, selectivity, index methods; JD-003 analysis | Four index scenarios attempted; corrections needed; no mastery or SQL execution verified | Finish index types, latest-order query, EXPLAIN, begin HLD/LLD/DSA |
 
+| [2026-12-01](daily-learning/2026-12-01.md) | Node.js worker threads/pools, memory leaks and nextTick vs setImmediate; TypeScript interfaces, declaration merging, unions, generics and utility types | Mock answers attempted; several corrections and explanations; not mastered | Retest TypeScript utilities/generics and Node memory leak troubleshooting; resume SQL/DSA |
+
 ## Subject tracker
 
 | Track | Confirmed learning in daily log | Not yet confirmed complete |
 |---|---|---|
 | SQL | Full scans, tree structures, write overhead; heap/TID and clustered/secondary explained; composite indexes, sorting and selectivity attempted; six PostgreSQL methods introduced | Independent index selection, covering/partial/spatial indexes, EXPLAIN, practical queries and window functions |
 | JavaScript | Async callbacks in forEach; map + Promise.all; for...of; error handling; recursion | Confident independent implementation and failure-handling mock |
-| TypeScript | — | Interface/type, generics, utility types and practical coding |
-| Node.js | — | Event loop, libuv, workers, memory profiling revision |
+| TypeScript | Interface/type and declaration merging explained; union question answered; generics and utility types explained with examples | Independent generics and utility type implementation, any vs unknown, confident interface/type explanation |
+| Node.js | nextTick/setImmediate explained; CPU offloading, worker pools and memory-leak debugging practiced; Map leak remediation explained | Independent nextTick explanation, worker pool backpressure, heap snapshot interpretation |
 | HLD | Roadmap planned only | Requirements, scaling, caching, major design exercises |
 | LLD | Roadmap planned only | OOP in TypeScript, SOLID, patterns and design exercises |
 | DSA | — | Missing number, Two Sum and further problems |
