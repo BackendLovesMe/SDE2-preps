@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 1 December 2026  
+**Last documented study day:** 2 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -14,6 +14,8 @@
 
 | [2026-12-01](daily-learning/2026-12-01.md) | Node.js worker threads/pools, memory leaks and nextTick vs setImmediate; TypeScript interfaces, declaration merging, unions, generics and utility types | Mock answers attempted; several corrections and explanations; not mastered | Retest TypeScript utilities/generics and Node memory leak troubleshooting; resume SQL/DSA |
 
+| [2026-12-02](daily-learning/2026-12-02.md) | Redis internals, SCAN, cache-aside, stampede, distributed locks and distributed systems; interview experience answer | Redis speed and stampede attempted; SCAN multiple-choice correct; lock expiry explained; not mastered | Retest lock ownership/expiry, Kafka replay, Redis scaling; carry forward SQL/TS |
+
 ## Subject tracker
 
 | Track | Confirmed learning in daily log | Not yet confirmed complete |
@@ -22,10 +24,11 @@
 | JavaScript | Async callbacks in forEach; map + Promise.all; for...of; error handling; recursion | Confident independent implementation and failure-handling mock |
 | TypeScript | Interface/type and declaration merging explained; union question answered; generics and utility types explained with examples | Independent generics and utility type implementation, any vs unknown, confident interface/type explanation |
 | Node.js | nextTick/setImmediate explained; CPU offloading, worker pools and memory-leak debugging practiced; Map leak remediation explained | Independent nextTick explanation, worker pool backpressure, heap snapshot interpretation |
-| HLD | Roadmap planned only | Requirements, scaling, caching, major design exercises |
+| HLD | Distributed-system fundamentals and cache-aside/stampede scenarios discussed | Full requirements, scaling and major design exercises |
+| Redis / distributed systems | RAM, I/O multiplexing, command execution, SCAN, cache-aside, stampede and lock ownership/expiry | Independent safe-lock implementation, TTL/invalidation, persistence, eviction, replication/cluster, Kafka replay |
 | LLD | Roadmap planned only | OOP in TypeScript, SOLID, patterns and design exercises |
 | DSA | — | Missing number, Two Sum and further problems |
-| Job search | Three JDs tracked; ConveGenius analyzed 30 Nov | Actual applications/referrals not verified |
+| Job search | Three JDs tracked; ConveGenius analyzed 30 Nov | Backend/distributed-system experience answer drafted 2 Dec; actual applications/referrals not verified |
 
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
@@ -34,6 +37,8 @@
 
 - Composite index column order determines usable search prefixes and ordering; a missing middle equality condition can prevent sort elimination.
 - A suitable index is not necessarily cheaper than a sequential scan when most rows match.
+
+- Redis lock ownership token is not an idempotency key; compare-and-delete must be atomic. Lease expiry can still permit stale writes.
 
 ## Pending question from 29 November
 Why does a shallower B+ Tree improve performance when a balanced BST and a B+ Tree are both logarithmic? Review I/O and page access costs; ask learner to explain independently.
