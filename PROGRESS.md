@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 2 December 2026  
+**Last documented study day:** 3 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -16,6 +16,8 @@
 
 | [2026-12-02](daily-learning/2026-12-02.md) | Redis internals, SCAN, cache-aside, stampede, distributed locks and distributed systems; interview experience answer | Redis speed and stampede attempted; SCAN multiple-choice correct; lock expiry explained; not mastered | Retest lock ownership/expiry, Kafka replay, Redis scaling; carry forward SQL/TS |
 
+| [2026-12-03](daily-learning/2026-12-03.md) | CI/CD failure recovery, readiness/liveness, Node.js memory metrics, heap snapshots and unbounded Map | Three mock answers attempted (7, 7.5, 7/10); not mastered | RSS vs heap follow-up; continue shared questionnaire only |
+
 ## Subject tracker
 
 | Track | Confirmed learning in daily log | Not yet confirmed complete |
@@ -23,7 +25,7 @@
 | SQL | Full scans, tree structures, write overhead; heap/TID and clustered/secondary explained; composite indexes, sorting and selectivity attempted; six PostgreSQL methods introduced | Independent index selection, covering/partial/spatial indexes, EXPLAIN, practical queries and window functions |
 | JavaScript | Async callbacks in forEach; map + Promise.all; for...of; error handling; recursion | Confident independent implementation and failure-handling mock |
 | TypeScript | Interface/type and declaration merging explained; union question answered; generics and utility types explained with examples | Independent generics and utility type implementation, any vs unknown, confident interface/type explanation |
-| Node.js | nextTick/setImmediate explained; CPU offloading, worker pools and memory-leak debugging practiced; Map leak remediation explained | Independent nextTick explanation, worker pool backpressure, heap snapshot interpretation |
+| Node.js | nextTick/setImmediate explained; CPU offloading, worker pools and memory-leak debugging practiced; Map leak remediation practiced; CI/CD failure recovery and readiness/liveness practiced | Independent nextTick explanation, worker pool backpressure, heap snapshot interpretation, stable heap with growing RSS |
 | HLD | Distributed-system fundamentals and cache-aside/stampede scenarios discussed | Full requirements, scaling and major design exercises |
 | Redis / distributed systems | RAM, I/O multiplexing, command execution, SCAN, cache-aside, stampede and lock ownership/expiry | Independent safe-lock implementation, TTL/invalidation, persistence, eviction, replication/cluster, Kafka replay |
 | LLD | Roadmap planned only | OOP in TypeScript, SOLID, patterns and design exercises |
@@ -39,6 +41,11 @@
 - A suitable index is not necessarily cheaper than a sequential scan when most rows match.
 
 - Redis lock ownership token is not an idempotency key; compare-and-delete must be atomic. Lease expiry can still permit stale writes.
+
+- Readiness controls traffic eligibility; liveness can trigger restart. Process memory metrics do not identify a leaking endpoint directly; global scope alone does not imply a leak.
+
+## Current study priority (3 December)
+Continue the shared interview questionnaire rather than unrelated roadmap topics. Pending: stable heapUsed with rising RSS, then high p99 latency and S3 security/presigned URLs. Recruiter outreach wording refined; submission not verified.
 
 ## Pending question from 29 November
 Why does a shallower B+ Tree improve performance when a balanced BST and a B+ Tree are both logarithmic? Review I/O and page access costs; ask learner to explain independently.
