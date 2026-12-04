@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 3 December 2026  
+**Last documented study day:** 4 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -18,6 +18,8 @@
 
 | [2026-12-03](daily-learning/2026-12-03.md) | CI/CD failure recovery, readiness/liveness, Node.js memory metrics, heap snapshots and unbounded Map | Three mock answers attempted (7, 7.5, 7/10); not mastered | RSS vs heap follow-up; continue shared questionnaire only |
 
+| [2026-12-04](daily-learning/2026-12-04.md) | Node.js Map retention retest, RSS vs heapUsed follow-up; interview topic research and prioritization | Map 10/10; RSS 4/10; no mastery or DSA solution verified | Event-loop output question, RSS retest, Node.js and DSA practice; continue existing questionnaire |
+
 ## Subject tracker
 
 | Track | Confirmed learning in daily log | Not yet confirmed complete |
@@ -25,7 +27,7 @@
 | SQL | Full scans, tree structures, write overhead; heap/TID and clustered/secondary explained; composite indexes, sorting and selectivity attempted; six PostgreSQL methods introduced | Independent index selection, covering/partial/spatial indexes, EXPLAIN, practical queries and window functions |
 | JavaScript | Async callbacks in forEach; map + Promise.all; for...of; error handling; recursion | Confident independent implementation and failure-handling mock |
 | TypeScript | Interface/type and declaration merging explained; union question answered; generics and utility types explained with examples | Independent generics and utility type implementation, any vs unknown, confident interface/type explanation |
-| Node.js | nextTick/setImmediate explained; CPU offloading, worker pools and memory-leak debugging practiced; Map leak remediation practiced; CI/CD failure recovery and readiness/liveness practiced | Independent nextTick explanation, worker pool backpressure, heap snapshot interpretation, stable heap with growing RSS |
+| Node.js | nextTick/setImmediate explained; CPU offloading, worker pools and memory-leak debugging practiced; Map leak remediation practiced; CI/CD failure recovery and readiness/liveness practiced | Independent nextTick explanation, worker pool backpressure, heap snapshot interpretation, stable heap with growing RSS (4/10 on 4 Dec); event-loop output question |
 | HLD | Distributed-system fundamentals and cache-aside/stampede scenarios discussed | Full requirements, scaling and major design exercises |
 | Redis / distributed systems | RAM, I/O multiplexing, command execution, SCAN, cache-aside, stampede and lock ownership/expiry | Independent safe-lock implementation, TTL/invalidation, persistence, eviction, replication/cluster, Kafka replay |
 | LLD | Roadmap planned only | OOP in TypeScript, SOLID, patterns and design exercises |
@@ -44,8 +46,10 @@
 
 - Readiness controls traffic eligibility; liveness can trigger restart. Process memory metrics do not identify a leaking endpoint directly; global scope alone does not imply a leak.
 
-## Current study priority (3 December)
-Continue the shared interview questionnaire rather than unrelated roadmap topics. Pending: stable heapUsed with rising RSS, then high p99 latency and S3 security/presigned URLs. Recruiter outreach wording refined; submission not verified.
+- Stable heapUsed with growing RSS does not by itself establish a JS heap leak; investigate native/external memory and allocator behavior.
+
+## Current study priority (4 December)
+Prioritize Node.js and DSA for the upcoming first round (system design excluded), alongside the existing interview questionnaire. Map retention retest correct; RSS versus heapUsed needs another independent attempt. Pending event-loop output question, high p99 latency and S3 security/presigned URLs. Reported interview topics researched; no application submission verified.
 
 ## Pending question from 29 November
 Why does a shallower B+ Tree improve performance when a balanced BST and a B+ Tree are both logarithmic? Review I/O and page access costs; ask learner to explain independently.
