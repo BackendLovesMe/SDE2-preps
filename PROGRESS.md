@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 4 December 2026  
+**Last documented study day:** 5 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -20,17 +20,19 @@
 
 | [2026-12-04](daily-learning/2026-12-04.md) | Node.js Map retention retest, RSS vs heapUsed follow-up; interview topic research and prioritization | Map 10/10; RSS 4/10; no mastery or DSA solution verified | Event-loop output question, RSS retest, Node.js and DSA practice; continue existing questionnaire |
 
+| [2026-12-05](daily-learning/2026-12-05.md) | Node.js memory investigation and streams; atomic wallet update; SQL window functions; Redis rate limiter introduced | Memory 8.5/10, streams 9/10; wallet explained after no answer; window function details unverified; no mastery | Cache invalidation, wallet retest, rate limiter boundary, window queries, event loop and DSA |
+
 ## Subject tracker
 
 | Track | Confirmed learning in daily log | Not yet confirmed complete |
 |---|---|---|
-| SQL | Full scans, tree structures, write overhead; heap/TID and clustered/secondary explained; composite indexes, sorting and selectivity attempted; six PostgreSQL methods introduced | Independent index selection, covering/partial/spatial indexes, EXPLAIN, practical queries and window functions |
+| SQL | Full scans, tree structures, write overhead; heap/TID and clustered/secondary explained; composite indexes, sorting and selectivity attempted; six PostgreSQL methods introduced; window functions covered (details unverified); atomic conditional wallet update explained | Independent index selection, covering/partial/spatial indexes, EXPLAIN, practical queries and window functions |
 | JavaScript | Async callbacks in forEach; map + Promise.all; for...of; error handling; recursion | Confident independent implementation and failure-handling mock |
 | TypeScript | Interface/type and declaration merging explained; union question answered; generics and utility types explained with examples | Independent generics and utility type implementation, any vs unknown, confident interface/type explanation |
-| Node.js | nextTick/setImmediate explained; CPU offloading, worker pools and memory-leak debugging practiced; Map leak remediation practiced; CI/CD failure recovery and readiness/liveness practiced | Independent nextTick explanation, worker pool backpressure, heap snapshot interpretation, stable heap with growing RSS (4/10 on 4 Dec); event-loop output question |
-| HLD | Distributed-system fundamentals and cache-aside/stampede scenarios discussed | Full requirements, scaling and major design exercises |
+| Node.js | nextTick/setImmediate explained; CPU offloading, worker pools and memory-leak debugging practiced; Map leak remediation practiced; CI/CD failure recovery and readiness/liveness practiced; memory investigation and streams/backpressure practiced | Independent nextTick explanation, worker pool backpressure, heap snapshot interpretation, stable heap with growing RSS (4/10 on 4 Dec); event-loop output question |
+| HLD | Distributed-system fundamentals and cache-aside/stampede scenarios discussed; Redis rate limiter introduced, boundary question pending | Full requirements, scaling and major design exercises |
 | Redis / distributed systems | RAM, I/O multiplexing, command execution, SCAN, cache-aside, stampede and lock ownership/expiry | Independent safe-lock implementation, TTL/invalidation, persistence, eviction, replication/cluster, Kafka replay |
-| LLD | Roadmap planned only | OOP in TypeScript, SOLID, patterns and design exercises |
+| LLD | Design prompts listed; no completed LLD exercise | OOP in TypeScript, SOLID, patterns and design exercises |
 | DSA | — | Missing number, Two Sum and further problems |
 | Job search | Three JDs tracked; ConveGenius analyzed 30 Nov | Backend/distributed-system experience answer drafted 2 Dec; actual applications/referrals not verified |
 
@@ -48,8 +50,10 @@
 
 - Stable heapUsed with growing RSS does not by itself establish a JS heap leak; investigate native/external memory and allocator behavior.
 
-## Current study priority (4 December)
-Prioritize Node.js and DSA for the upcoming first round (system design excluded), alongside the existing interview questionnaire. Map retention retest correct; RSS versus heapUsed needs another independent attempt. Pending event-loop output question, high p99 latency and S3 security/presigned URLs. Reported interview topics researched; no application submission verified.
+- Prefer pipeline for stream error handling; backpressure limits buffering when a consumer is slower. A separate balance read and write is unsafe without appropriate locking; use an atomic conditional update and transactional ledger.
+
+## Current study priority (5 December)
+Prioritize Node.js and DSA for the upcoming first round, alongside the existing interview questionnaire. Retest RSS and wallet concurrency; answer cache invalidation and event-loop output; practice window functions and rate limiter boundary question. High p99 latency and S3 security/presigned URLs remain unverified. No new application submission verified.
 
 ## Pending question from 29 November
 Why does a shallower B+ Tree improve performance when a balanced BST and a B+ Tree are both logarithmic? Review I/O and page access costs; ask learner to explain independently.
