@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 5 December 2026  
+**Last documented study day:** 6 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -22,6 +22,8 @@
 
 | [2026-12-05](daily-learning/2026-12-05.md) | Node.js memory investigation and streams; atomic wallet update; SQL window functions; Redis rate limiter introduced | Memory 8.5/10, streams 9/10; wallet explained after no answer; window function details unverified; no mastery | Cache invalidation, wallet retest, rate limiter boundary, window queries, event loop and DSA |
 
+| [2026-12-06](daily-learning/2026-12-06.md) | Kafka/Node mock, SQL indexing and database locking; backend assessment requirements and reported interview topics | Mock 7.5/10 overall; Kafka 5.5, Node 8, concurrency 7; pessimistic locking 9/10; optimistic explained; assessment implementation unverified | Optimistic retest, Kafka lag/order, weak indexes, DSA and production questionnaire |
+
 ## Subject tracker
 
 | Track | Confirmed learning in daily log | Not yet confirmed complete |
@@ -35,6 +37,12 @@
 | LLD | Design prompts listed; no completed LLD exercise | OOP in TypeScript, SOLID, patterns and design exercises |
 | DSA | — | Missing number, Two Sum and further problems |
 | Job search | Three JDs tracked; ConveGenius analyzed 30 Nov | Backend/distributed-system experience answer drafted 2 Dec; actual applications/referrals not verified |
+
+### 6 December tracker additions
+- SQL: covering/composite indexes, leftmost prefix, selectivity and sorting practiced; pessimistic locking practiced (9/10), optimistic locking explained, independent answer pending.
+- Kafka: partition assignment, failure takeover and offset timing attempted; lag, ordering and replay pending.
+- Node.js: mock rating 8/10; backend assessment requirements discussed, no verified implementation or test result.
+- HLD/LLD/DSA: interview prompts reported only; no completed designs or DSA solutions verified.
 
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
@@ -52,7 +60,12 @@
 
 - Prefer pipeline for stream error handling; backpressure limits buffering when a consumer is slower. A separate balance read and write is unsafe without appropriate locking; use an atomic conditional update and transactional ledger.
 
-## Current study priority (5 December)
+- Database row locks are released at transaction completion, not HTTP request completion; optimistic version checks detect stale writes through affected-row counts.
+
+## Current study priority (6 December)
+Retest optimistic locking, Kafka lag/order and weaker indexing scenarios. Prioritize independent DSA practice and production questionnaire (S3, CI/CD, memory); leaderboard and canvas are reported prompts, not completed designs. Assessment requirements reviewed; implementation and results unverified.
+
+## Previous study priority (5 December)
 Prioritize Node.js and DSA for the upcoming first round, alongside the existing interview questionnaire. Retest RSS and wallet concurrency; answer cache invalidation and event-loop output; practice window functions and rate limiter boundary question. High p99 latency and S3 security/presigned URLs remain unverified. No new application submission verified.
 
 ## Pending question from 29 November
