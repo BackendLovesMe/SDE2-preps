@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 6 December 2026  
+**Last documented study day:** 7 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -24,6 +24,8 @@
 
 | [2026-12-06](daily-learning/2026-12-06.md) | Kafka/Node mock, SQL indexing and database locking; backend assessment requirements and reported interview topics | Mock 7.5/10 overall; Kafka 5.5, Node 8, concurrency 7; pessimistic locking 9/10; optimistic explained; assessment implementation unverified | Optimistic retest, Kafka lag/order, weak indexes, DSA and production questionnaire |
 
+| [2026-12-07](daily-learning/2026-12-07.md) | 15-question mock, API optimization, PostgreSQL indexing, TypeScript revision, greedy DSA, monitoring HLD | Mock 8.6/10; DSA and HLD explained, independent implementation/design defense unverified; interview taken, outcome unknown | HLD/LLD practice, independent DSA dry runs, Promise/TS retest, carry forward Kafka and locking |
+
 ## Subject tracker
 
 | Track | Confirmed learning in daily log | Not yet confirmed complete |
@@ -44,6 +46,14 @@
 - Node.js: mock rating 8/10; backend assessment requirements discussed, no verified implementation or test result.
 - HLD/LLD/DSA: interview prompts reported only; no completed designs or DSA solutions verified.
 
+### 7 December tracker additions
+- Node.js/JS/Redis: concurrency, Promise chains and cache-aside practiced; microtask/I/O distinction, rejection propagation and cache refill races need retest.
+- SQL: API optimization, PostgreSQL B-tree, composite index and keyset pagination reviewed; query execution unverified.
+- TypeScript: interfaces/types/generics revised; independent implementation pending.
+- DSA: greedy sorting discount example reviewed; no accepted submission verified; dry-run variables and recalculate changed inputs.
+- HLD: monitoring for 12,000 servers explained, including ingestion, push/pull, Kafka, time-series storage, downsampling and queries; independent defense pending. LLD planned only.
+- Interview taken; outcome unknown. No mastery claimed.
+
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
 - `forEach` can invoke async callbacks but does not await their returned promises.
@@ -62,7 +72,10 @@
 
 - Database row locks are released at transaction completion, not HTTP request completion; optimistic version checks detect stale writes through affected-row counts.
 
-## Current study priority (6 December)
+## Current study priority (7 December)
+Practice HLD trade-offs and end-to-end dry runs, complete one LLD exercise, independently solve DSA with variable-level traces, retest Promise chains and TypeScript. Carry forward Kafka replay/order, optimistic locking and S3 questions.
+
+## Previous study priority (6 December)
 Retest optimistic locking, Kafka lag/order and weaker indexing scenarios. Prioritize independent DSA practice and production questionnaire (S3, CI/CD, memory); leaderboard and canvas are reported prompts, not completed designs. Assessment requirements reviewed; implementation and results unverified.
 
 ## Previous study priority (5 December)
