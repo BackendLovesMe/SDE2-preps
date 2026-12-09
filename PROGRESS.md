@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 8 December 2026  
+**Last documented study day:** 9 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -27,6 +27,8 @@
 | [2026-12-07](daily-learning/2026-12-07.md) | 15-question mock, API optimization, PostgreSQL indexing, TypeScript revision, greedy DSA, monitoring HLD | Mock 8.6/10; DSA and HLD explained, independent implementation/design defense unverified; interview taken, outcome unknown | HLD/LLD practice, independent DSA dry runs, Promise/TS retest, carry forward Kafka and locking |
 
 | [2026-12-08](daily-learning/2026-12-08.md) | PostgreSQL heap/index follow-up, leaderboard/outbox revision, hotel reservation HLD review | SQL scenarios attempted; HLD corrections explained; two interviews reported, outcomes unknown; DSA prompts only; no mastery | Reservation concurrency and schema, outbox retest, independent DSA and EXPLAIN |
+
+| [2026-12-09](daily-learning/2026-12-09.md) | Reservation normalization, seasonal pricing, write/concurrency trade-offs; e-commerce cart storage | Reservation practiced/corrected; cart explained; no independent implementation or mastery verified | Defend atomic booking, cart checkout, SQL and DSA dry runs |
 
 ## Subject tracker
 
@@ -61,6 +63,10 @@
 - HLD: leaderboard outbox transaction corrected; hotel reservation date ranges, concurrency, hold expiry, price snapshots and reliable events reviewed. Independent defense pending; write-count optimization needs validation.
 - DSA: matrix rotation, string reorganization and House Robber prompts identified; independent solutions unverified. Two interviews reported, outcomes unknown. No new standalone JS/TS/Node/LLD exercise verified.
 
+### 9 December tracker additions
+- HLD/SQL: reservation normalization, pricing rules and inventory versus ledger trade-offs practiced; cart PostgreSQL/Redis storage explained. Independent implementation pending.
+- Job search: feedback reviewed; upcoming interviews noted. No new attendance or application submission verified.
+
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
 - `forEach` can invoke async callbacks but does not await their returned promises.
@@ -79,7 +85,10 @@
 
 - Database row locks are released at transaction completion, not HTTP request completion; optimistic version checks detect stale writes through affected-row counts.
 
-## Current study priority (8 December)
+## Current study priority (9 December)
+Defend reservation concurrency and pricing, dry-run cart checkout, practice SQL and independent DSA; carry forward LLD and prior pending topics.
+
+## Previous study priority (8 December)
 Independently defend reservation schema, concurrency and write counts; retest outbox and leaderboard sharding/freshness; solve the three DSA prompts and explain sequential scan selection. Carry forward LLD and earlier pending topics.
 
 ## Previous study priority (7 December)
