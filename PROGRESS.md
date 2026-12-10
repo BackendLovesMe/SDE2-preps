@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 9 December 2026  
+**Last documented study day:** 10 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -29,6 +29,8 @@
 | [2026-12-08](daily-learning/2026-12-08.md) | PostgreSQL heap/index follow-up, leaderboard/outbox revision, hotel reservation HLD review | SQL scenarios attempted; HLD corrections explained; two interviews reported, outcomes unknown; DSA prompts only; no mastery | Reservation concurrency and schema, outbox retest, independent DSA and EXPLAIN |
 
 | [2026-12-09](daily-learning/2026-12-09.md) | Reservation normalization, seasonal pricing, write/concurrency trade-offs; e-commerce cart storage | Reservation practiced/corrected; cart explained; no independent implementation or mastery verified | Defend atomic booking, cart checkout, SQL and DSA dry runs |
+
+| [2026-12-10](daily-learning/2026-12-10.md) | Node.js event loop, Promise failure, PostgreSQL indexing/window functions, backend fundamentals, Koko binary search | I/O scheduling 10/10; indexing 8.5 and 9/10; DSA explained, HLD mock incomplete; no mastery | Top two distinct salaries, independent Koko solution, HLD requirements and EXPLAIN |
 
 ## Subject tracker
 
@@ -67,6 +69,12 @@
 - HLD/SQL: reservation normalization, pricing rules and inventory versus ledger trade-offs practiced; cart PostgreSQL/Redis storage explained. Independent implementation pending.
 - Job search: feedback reviewed; upcoming interviews noted. No new attendance or application submission verified.
 
+### 10 December tracker additions
+- Node.js/JS: event-loop output practiced; I/O immediate versus timer retest 10/10. Promise.all rejection does not cancel work; critical versus optional database failure, streams and WebSocket/SSE reviewed.
+- SQL: heap/TID, composite prefix and tie-breaker practiced (8.5 and 9/10); window functions reviewed, top two distinct salaries pending. TypeORM internals and database choice discussed.
+- DSA: Koko Eating Bananas explained, O(n log M); independent implementation unverified.
+- HLD mock requirements unanswered; interviews scheduled but attendance/outcomes unverified. No mastery or completed LLD/standalone TypeScript exercise verified.
+
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
 - `forEach` can invoke async callbacks but does not await their returned promises.
@@ -85,7 +93,10 @@
 
 - Database row locks are released at transaction completion, not HTTP request completion; optimistic version checks detect stale writes through affected-row counts.
 
-## Current study priority (9 December)
+## Current study priority (10 December)
+Solve top two distinct salaries and Koko independently; complete HLD requirements and concurrency defense; retest event loop, Promise failures and EXPLAIN. Carry forward LLD and TypeScript.
+
+## Previous study priority (9 December)
 Defend reservation concurrency and pricing, dry-run cart checkout, practice SQL and independent DSA; carry forward LLD and prior pending topics.
 
 ## Previous study priority (8 December)
