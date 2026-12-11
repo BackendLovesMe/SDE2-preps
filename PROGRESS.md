@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 10 December 2026  
+**Last documented study day:** 11 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -31,6 +31,8 @@
 | [2026-12-09](daily-learning/2026-12-09.md) | Reservation normalization, seasonal pricing, write/concurrency trade-offs; e-commerce cart storage | Reservation practiced/corrected; cart explained; no independent implementation or mastery verified | Defend atomic booking, cart checkout, SQL and DSA dry runs |
 
 | [2026-12-10](daily-learning/2026-12-10.md) | Node.js event loop, Promise failure, PostgreSQL indexing/window functions, backend fundamentals, Koko binary search | I/O scheduling 10/10; indexing 8.5 and 9/10; DSA explained, HLD mock incomplete; no mastery | Top two distinct salaries, independent Koko solution, HLD requirements and EXPLAIN |
+
+| [2026-12-11](daily-learning/2026-12-11.md) | Notification architecture: actual Agenda scheduling vs proposed Kafka event delivery; distributed systems | Explained/reviewed; no independent implementation or mastery verified | Defend scheduling, idempotency and recovery; carry forward SQL/DSA/LLD |
 
 ## Subject tracker
 
@@ -75,6 +77,11 @@
 - DSA: Koko Eating Bananas explained, O(n log M); independent implementation unverified.
 - HLD mock requirements unanswered; interviews scheduled but attendance/outcomes unverified. No mastery or completed LLD/standalone TypeScript exercise verified.
 
+### 11 December tracker additions
+- HLD/Node.js: notification scheduling and event-driven alternative reviewed; Kafka explicitly proposed, not implemented in the reviewed platform. Component roles, validation, provider delivery, retries and observability explained.
+- Distributed systems: fundamentals and failure-handling patterns explained; independent defense pending.
+- Job search: further interview round confirmed; attendance/outcome and applications unverified. No new standalone SQL, JS, TS, DSA or completed LLD exercise verified.
+
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
 - `forEach` can invoke async callbacks but does not await their returned promises.
@@ -93,7 +100,10 @@
 
 - Database row locks are released at transaction completion, not HTTP request completion; optimistic version checks detect stale writes through affected-row counts.
 
-## Current study priority (10 December)
+## Current study priority (11 December)
+Independently defend notification scheduling versus event delivery, idempotency, retry and recovery; solve pending PostgreSQL salary query and Koko independently; retest TypeORM/SQL execution and complete LLD.
+
+## Previous study priority (10 December)
 Solve top two distinct salaries and Koko independently; complete HLD requirements and concurrency defense; retest event loop, Promise failures and EXPLAIN. Carry forward LLD and TypeScript.
 
 ## Previous study priority (9 December)
