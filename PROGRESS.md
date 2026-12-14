@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 13 December 2026  
+**Last documented study day:** 14 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -37,6 +37,8 @@
 | [2026-12-12](daily-learning/2026-12-12.md) | Kafka rationale, traffic buffering, partition logs, lag and configuration versioning | Kafka answer 7/10; storage understanding confirmed after explanation; versioning explained; no mastery | Offset storage, restart/replay, retention, deterministic retries; carry forward SQL/DSA/LLD |
 
 | [2026-12-13](daily-learning/2026-12-13.md) | Browser vs Node event loop; provider retry policy; notification HLD mock prompt | Explained/corrected; mock initiated, not completed; no mastery | Independent HLD defense, retry safety, Kafka recovery and event-loop retest |
+
+| [2026-12-14](daily-learning/2026-12-14.md) | Partial backend mock: architecture, Kafka reliability, worker threads, memory leaks; Koko retrospective | Introduction 8/10, architecture 15/20, Kafka 8/10, workers 8/10, memory 7/10; event-loop answer incomplete; no mastery | Retest heap snapshots, libuv distinction, delayed webhooks, event loop and independent coding |
 
 ## Subject tracker
 
@@ -96,6 +98,11 @@
 - HLD: bounded retries, backoff/jitter, non-retryable client errors and ambiguous timeout outcomes corrected; notification HLD mock prompt presented, independent design pending.
 - No new SQL, TS, DSA or completed LLD exercise verified; no new recruitment activity found in available earlier tracker checks.
 
+### 14 December tracker additions
+- HLD/Kafka: partial mock practiced; distinguish scheduling, idempotency and template validation; delayed webhook handling pending.
+- Node.js: worker threads and memory leak answers practiced; libuv distinction and heap snapshots need retest; event-loop answer incomplete.
+- DSA: Koko retrospective reviewed, corrected hours and binary search boundary; no new independent submission verified. No new standalone SQL, TS or completed LLD verified.
+
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
 - `forEach` can invoke async callbacks but does not await their returned promises.
@@ -114,7 +121,10 @@
 
 - Database row locks are released at transaction completion, not HTTP request completion; optimistic version checks detect stale writes through affected-row counts.
 
-## Current study priority (13 December)
+## Current study priority (14 December)
+Retest heap snapshots, worker threads versus libuv, event-loop output, delayed webhooks and Kafka offset recovery. Independently solve Koko and PostgreSQL salary query; carry forward LLD.
+
+## Previous study priority (13 December)
 Complete notification HLD independently; defend provider retry safety and ambiguous delivery; retest event-loop output and Kafka offset/recovery. Carry forward PostgreSQL salary query, Koko and LLD.
 
 ## Previous study priority (12 December)
