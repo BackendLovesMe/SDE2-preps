@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 14 December 2026  
+**Last documented study day:** 15 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -39,6 +39,8 @@
 | [2026-12-13](daily-learning/2026-12-13.md) | Browser vs Node event loop; provider retry policy; notification HLD mock prompt | Explained/corrected; mock initiated, not completed; no mastery | Independent HLD defense, retry safety, Kafka recovery and event-loop retest |
 
 | [2026-12-14](daily-learning/2026-12-14.md) | Partial backend mock: architecture, Kafka reliability, worker threads, memory leaks; Koko retrospective | Introduction 8/10, architecture 15/20, Kafka 8/10, workers 8/10, memory 7/10; event-loop answer incomplete; no mastery | Retest heap snapshots, libuv distinction, delayed webhooks, event loop and independent coding |
+
+| [2026-12-15](daily-learning/2026-12-15.md) | Notification HLD, provider adapters, step-level retries, outbox, SOLID, proactive alerts and pessimistic locking | Locking practiced 8/10; other topics reviewed/explained; no mastery or completed implementation verified | Retest claim recovery, outbox, retry safety and independent coding |
 
 ## Subject tracker
 
@@ -103,6 +105,11 @@
 - Node.js: worker threads and memory leak answers practiced; libuv distinction and heap snapshots need retest; event-loop answer incomplete.
 - DSA: Koko retrospective reviewed, corrected hours and binary search boundary; no new independent submission verified. No new standalone SQL, TS or completed LLD verified.
 
+### 15 December tracker additions
+- HLD/LLD: provider adapter, registry/factory, SOLID, step-level retries, outbox and proactive alert escalation reviewed; independent implementation pending.
+- SQL: pessimistic locking practiced (8/10); SKIP LOCKED correction explained; execution unverified.
+- Leadership preparation and recruitment activity noted; interview attendance/outcome unverified. No new independent JS/TS/Node coding or DSA submission verified.
+
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
 - `forEach` can invoke async callbacks but does not await their returned promises.
@@ -121,7 +128,10 @@
 
 - Database row locks are released at transaction completion, not HTTP request completion; optimistic version checks detect stale writes through affected-row counts.
 
-## Current study priority (14 December)
+## Current study priority (15 December)
+Retest SKIP LOCKED and claim recovery, outbox, provider retry safety and alert escalation. Carry forward heap snapshots, event loop, Kafka offsets, independent Koko, salary query and LLD.
+
+## Previous study priority (14 December)
 Retest heap snapshots, worker threads versus libuv, event-loop output, delayed webhooks and Kafka offset recovery. Independently solve Koko and PostgreSQL salary query; carry forward LLD.
 
 ## Previous study priority (13 December)
