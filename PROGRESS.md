@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 17 December 2026  
+**Last documented study day:** 18 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -45,6 +45,8 @@
 | [2026-12-16](daily-learning/2026-12-16.md) | Interview feedback-request wording | No new technical completion or score verified; feedback receipt unverified | Independent SQL, DSA, LLD and reliability retests |
 
 | [2026-12-17](daily-learning/2026-12-17.md) | Layered backend security interview retrospective; product-based Node.js job research | Security explained/corrected; no independent retest, new score or mastery verified | Retest threat-to-control mapping and credential leaks; carry forward independent coding |
+
+| [2026-12-18](daily-learning/2026-12-18.md) | Backend technical-interview shortlist and availability reply; separate referral and application acknowledgement | No new technical practice, score or mastery verified | Independent SQL, DSA, security, LLD and Kafka retests; prepare for technical interview |
 
 ## Subject tracker
 
@@ -121,6 +123,10 @@
 - HLD/security: TLS, WAF, authentication/authorization, rate limiting, input validation, parameterized SQL, secret rotation, least privilege and audit/log masking explained; independent defense pending.
 - Job search: product-based Node.js roles researched; no new interview invitation or application submission verified. No new independent coding exercise verified.
 
+### 18 December tracker additions
+- Job search: technical-interview shortlist received and availability sent; separate referral and application acknowledgement received. Interview confirmation/completion unverified.
+- No new date-specific technical completion verified; existing subject statuses unchanged.
+
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
 - `forEach` can invoke async callbacks but does not await their returned promises.
@@ -139,7 +145,10 @@
 
 - Database row locks are released at transaction completion, not HTTP request completion; optimistic version checks detect stale writes through affected-row counts.
 
-## Current study priority (17 December)
+## Current study priority (18 December)
+Prepare for the shortlisted backend technical interview; independently retest security and credential leak response, salary ranking, Koko, TypeScript provider adapter, Kafka offsets and retry safety.
+
+## Previous study priority (17 December)
 Retest security layers, credential leak response and internal misuse; carry forward independent salary ranking, Koko, TypeScript provider adapter, Kafka offsets and retry safety.
 
 ## Previous study priority (16 December)
