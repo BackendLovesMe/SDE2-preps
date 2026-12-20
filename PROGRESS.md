@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 19 December 2026  
+**Last documented study day:** 20 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -49,6 +49,8 @@
 | [2026-12-18](daily-learning/2026-12-18.md) | Backend technical-interview shortlist and availability reply; separate referral and application acknowledgement | No new technical practice, score or mastery verified | Independent SQL, DSA, security, LLD and Kafka retests; prepare for technical interview |
 
 | [2026-12-19](daily-learning/2026-12-19.md) | Shipping capacity binary search; normalized e-commerce schema discussion; recovered question bank | DSA explained; HLD trade-off attempted; independent solution and MVCC answer pending | Retest bounds, MVCC, SQL and backend mock |
+
+| [2026-12-20](daily-learning/2026-12-20.md) | AWS EC2 scaling, ALB/ASG, storage, IoT/MQTT/TLS and Node streams | Scaling answer attempted/corrected; other concepts reviewed; no mastery or independent coding verified | Retest scaling, IoT failure handling, SQL/DSA and backend mock |
 
 ## Subject tracker
 
@@ -134,6 +136,11 @@
 - HLD/SQL: normalization write-cost concern raised; MVCC/row-lock follow-up pending.
 - Question bank recovered; no new mastery or mock score verified.
 
+### 20 December tracker additions
+- AWS/HLD: horizontal EC2 scaling attempted; investigate bottlenecks, ASG/ALB, multi-AZ and healthy instances clarified. IoT/MQTT/TLS and storage reviewed; full design unverified.
+- Node.js: streams/pipeline/backpressure reviewed; no independent execution verified.
+- Existing interview shortlist revisited; no new confirmed slot, application or mastery verified.
+
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
 - `forEach` can invoke async callbacks but does not await their returned promises.
@@ -152,7 +159,10 @@
 
 - Database row locks are released at transaction completion, not HTTP request completion; optimistic version checks detect stale writes through affected-row counts.
 
-## Current study priority (19 December)
+## Current study priority (20 December)
+Retest AWS scaling and IoT design, Node streams and failure handling; independently solve shipping capacity and SQL salary ranking; carry forward MVCC, Kafka and TypeScript LLD.
+
+## Previous study priority (19 December)
 Independently solve shipping capacity, defend normalization and MVCC, and carry forward SQL salary ranking, Node.js, Kafka recovery and TypeScript LLD.
 
 ## Previous study priority (18 December)
