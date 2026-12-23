@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 22 December 2026  
+**Last documented study day:** 23 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -55,6 +55,8 @@
 | [2026-12-21](daily-learning/2026-12-21.md) | Security, proactive alerts, journey tracking, AI workflow and partial Node.js mock | Four-question mock 8.9/10; Node first answer 7/10; no mastery or independent coding verified | Logging durability, finish Node mock, independent SQL/DSA |
 
 | [2026-12-22](daily-learning/2026-12-22.md) | Bus ticket booking HLD requirements, NFRs and capacity assumptions | Phase 1 explained; independent design and coding unverified; no mastery | Complete HLD phases, then concurrency defense; carry forward Node mock, SQL and DSA |
+
+| [2026-12-23](daily-learning/2026-12-23.md) | Job-search refinement and recruitment activity; two DSA prompts received | No new technical completion, score or mastery verified | Finish bus HLD, independently solve DSA prompts, SQL and Node mock |
 
 ## Subject tracker
 
@@ -153,6 +155,10 @@
 - HLD: bus booking restarted from requirements, NFRs and hypothetical capacity assumptions; remaining phases and independent defense pending.
 - Interview confirmation remained unverified at latest tracker check; no new independent coding or mastery verified.
 
+### 23 December tracker additions
+- Job search: recent-posting filter and recruiter-contact tool discussed; application acknowledgement and unsuccessful outcome recorded; existing interview confirmation unverified.
+- DSA prompts received, not solved. No new technical completion verified; prior HLD discussion not counted again.
+
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
 - `forEach` can invoke async callbacks but does not await their returned promises.
@@ -171,7 +177,10 @@
 
 - Database row locks are released at transaction completion, not HTTP request completion; optimistic version checks detect stale writes through affected-row counts.
 
-## Current study priority (22 December)
+## Current study priority (23 December)
+Finish bus-booking architecture and concurrency defense; solve received DSA prompts independently; carry forward Node mock, logging durability, PostgreSQL and TypeScript LLD.
+
+## Previous study priority (22 December)
 Finish bus-booking HLD phases before cross-questioning; then defend seat concurrency and failures. Carry forward Node mock, logging durability, independent SQL/DSA and TypeScript LLD.
 
 ## Previous study priority (21 December)
