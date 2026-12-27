@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 23 December 2026  
+**Last documented study day:** 27 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -57,6 +57,8 @@
 | [2026-12-22](daily-learning/2026-12-22.md) | Bus ticket booking HLD requirements, NFRs and capacity assumptions | Phase 1 explained; independent design and coding unverified; no mastery | Complete HLD phases, then concurrency defense; carry forward Node mock, SQL and DSA |
 
 | [2026-12-23](daily-learning/2026-12-23.md) | Job-search refinement and recruitment activity; two DSA prompts received | No new technical completion, score or mastery verified | Finish bus HLD, independently solve DSA prompts, SQL and Node mock |
+
+| [2026-12-27](daily-learning/2026-12-27.md) | Monitoring HLD: Kafka, InfluxDB raw/aggregate storage, query path, buffering and retry reliability | Architecture and failure scenarios explained; independent defense and mastery unverified | Partition sizing, aggregation, deduplication, SQL/DSA/Node practice |
 
 ## Subject tracker
 
@@ -159,6 +161,10 @@
 - Job search: recent-posting filter and recruiter-contact tool discussed; application acknowledgement and unsuccessful outcome recorded; existing interview confirmation unverified.
 - DSA prompts received, not solved. No new technical completion verified; prior HLD discussion not counted again.
 
+### 27 December tracker additions
+- HLD: full monitoring architecture draft explained; local durable buffering versus transactional outbox, exponential backoff, jitter and ambiguous HTTP 202 delivery discussed. Independent implementation and defense pending.
+- No new standalone coding, score or recruitment outcome verified. Daily files for 24–26 December are not backfilled in this update; 26 December file lookup returned 404.
+
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
 - `forEach` can invoke async callbacks but does not await their returned promises.
@@ -177,7 +183,10 @@
 
 - Database row locks are released at transaction completion, not HTTP request completion; optimistic version checks detect stale writes through affected-row counts.
 
-## Current study priority (23 December)
+## Current study priority (27 December)
+Defend monitoring partition sizing, aggregation, retention, alert deduplication and lost-202 retry safety; resume independent SQL, DSA and Node.js practice.
+
+## Previous study priority (23 December)
 Finish bus-booking architecture and concurrency defense; solve received DSA prompts independently; carry forward Node mock, logging durability, PostgreSQL and TypeScript LLD.
 
 ## Previous study priority (22 December)
