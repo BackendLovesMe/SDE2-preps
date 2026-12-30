@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 29 December 2026  
+**Last documented study day:** 30 December 2026  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -61,6 +61,8 @@
 | [2026-12-27](daily-learning/2026-12-27.md) | Monitoring HLD: Kafka, InfluxDB raw/aggregate storage, query path, buffering and retry reliability | Architecture and failure scenarios explained; independent defense and mastery unverified | Partition sizing, aggregation, deduplication, SQL/DSA/Node practice |
 
 | [2026-12-29](daily-learning/2026-12-29.md) | Application acknowledgement; no new technical completion verified | No new practice or mastery verified | Messaging routing, migration validation, independent SQL/DSA and Node mock |
+
+| [2026-12-30](daily-learning/2026-12-30.md) | Two backend application emails sent | No new technical completion or mastery verified | Independent SQL/DSA, Node mock, migration validation and messaging routing |
 
 ## Subject tracker
 
@@ -185,7 +187,10 @@
 
 - Database row locks are released at transaction completion, not HTTP request completion; optimistic version checks detect stale writes through affected-row counts.
 
-## Current study priority (29 December)
+## Current study priority (30 December)
+Independently solve SQL and DSA exercises; resume Node mock; retest migration validation and messaging routing.
+
+## Previous study priority (29 December)
 Retest messaging routing and migration validation; resume independent SQL, DSA and Node.js practice.
 
 ## Previous study priority (27 December)
