@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 30 December 2026  
+**Last documented study day:** 1 January 2027  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -63,6 +63,8 @@
 | [2026-12-29](daily-learning/2026-12-29.md) | Application acknowledgement; no new technical completion verified | No new practice or mastery verified | Messaging routing, migration validation, independent SQL/DSA and Node mock |
 
 | [2026-12-30](daily-learning/2026-12-30.md) | Two backend application emails sent | No new technical completion or mastery verified | Independent SQL/DSA, Node mock, migration validation and messaging routing |
+
+| [2027-01-01](daily-learning/2027-01-01.md) | One application email sent; three application acknowledgements received | No new technical completion or mastery verified | Independent SQL/DSA, Node mock, HLD defense and TypeScript LLD |
 
 ## Subject tracker
 
