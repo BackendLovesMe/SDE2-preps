@@ -1,7 +1,7 @@
 # SDE-2 Preparation Progress
 
 **Target:** Interview readiness by 12 January 2027  
-**Last documented study day:** 1 January 2027  
+**Last documented study day:** 2 January 2027  
 **Progress rule:** Explained is not the same as practised or mastered.
 
 ## Daily log
@@ -65,6 +65,8 @@
 | [2026-12-30](daily-learning/2026-12-30.md) | Two backend application emails sent | No new technical completion or mastery verified | Independent SQL/DSA, Node mock, migration validation and messaging routing |
 
 | [2027-01-01](daily-learning/2027-01-01.md) | One application email sent; three application acknowledgements received | No new technical completion or mastery verified | Independent SQL/DSA, Node mock, HLD defense and TypeScript LLD |
+
+| [2027-01-02](daily-learning/2027-01-02.md) | Existing question bank cumulative assessment; SQL indexing; HR outreach wording | Q1–39 cumulative 7.1/10; Q39 8/10; Q40 unanswered; no mastery | Resume Q40, retest indexing and pooling, continue collected questions |
 
 ## Subject tracker
 
@@ -171,6 +173,12 @@
 - HLD: full monitoring architecture draft explained; local durable buffering versus transactional outbox, exponential backoff, jitter and ambiguous HTTP 202 delivery discussed. Independent implementation and defense pending.
 - No new standalone coding, score or recruitment outcome verified. Daily files for 24–26 December are not backfilled in this update; 26 December file lookup returned 404.
 
+### 2 January tracker additions
+- SQL: indexing practiced; B-tree internals, partial/covering/index-only indexes and cursor pagination need retest. Q40 logical execution order unanswered.
+- Cumulative Q1–39 mock 7.1/10; depth 6/10 and communication 6.5/10. Individual question dates not fully verified.
+- Later evidence from 1 January: connection pooling practiced (6/10); 50 pods × 20 = 1,000 potential connections, not 20 total. PgBouncer explained. Prior daily file unchanged.
+- HR outreach wording requested; sending and new applications unverified. No new independent code or mastery verified.
+
 ## Important corrections
 - Twenty separate secondary indexes generally mean **twenty separate B+ Tree index structures**, not a single deeper tree.
 - `forEach` can invoke async callbacks but does not await their returned promises.
@@ -189,7 +197,10 @@
 
 - Database row locks are released at transaction completion, not HTTP request completion; optimistic version checks detect stale writes through affected-row counts.
 
-## Current study priority (30 December)
+## Current study priority (2 January)
+Resume collected question bank at Q40; retest SQL execution order, indexing and pooling without excessive specialization. Continue independent SQL/DSA and Node practice.
+
+## Previous study priority (30 December)
 Independently solve SQL and DSA exercises; resume Node mock; retest migration validation and messaging routing.
 
 ## Previous study priority (29 December)
